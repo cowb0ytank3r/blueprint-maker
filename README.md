@@ -6,15 +6,18 @@ Upload a survey, plot plan or a photo of a sketch. Set its scale, trace the outs
 
 Blueprint Maker is a single HTML file. It has no install, no account and no server, and it works offline. Your plans never leave your computer.
 
+**Use it now: https://cowb0ytank3r.github.io/blueprint-maker/** ([see the example](https://cowb0ytank3r.github.io/blueprint-maker/#example))
+
 ![The site sheet: two buildings traced over a sample plot plan](docs/screenshot-site.jpg)
 
 ![A floor plan with outside and inside wall lengths, numbered corners, doors, windows and fixtures](docs/screenshot-floor-plan.jpg)
 
 ## Try it
 
+- **Use it online.** Open https://cowb0ytank3r.github.io/blueprint-maker/. It runs entirely in your browser. Nothing you upload is sent anywhere, and your work is saved in that browser.
 - **Run it locally.** Download this repository (Code → Download ZIP), unzip it, and open `index.html` in a browser.
-- **Host it.** Put the folder on any static host. GitHub Pages works: Settings → Pages → Deploy from a branch → `main` / root.
-- **See the example.** Click **Open the example** on the start screen, or open `index.html#example`. The example is a made-up cottage and garage traced over [`examples/sample-plot-plan.png`](examples/sample-plot-plan.png).
+- **Host your own copy.** Put the folder on any static host. GitHub Pages works: Settings → Pages → Deploy from a branch → `main` / root.
+- **See the example.** Click **Open the example** on the start screen, or open `index.html#example` ([online](https://cowb0ytank3r.github.io/blueprint-maker/#example)). The example is a made-up cottage and garage traced over [`examples/sample-plot-plan.png`](examples/sample-plot-plan.png).
 
 When `index.html` is opened straight from disk, browsers block it from reading files next to it. In that case the example opens without its plan image. To get the plan image too, either host the folder or drop `examples/example-project.json` onto the page.
 
